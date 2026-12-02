@@ -5,6 +5,7 @@ permalink: /ultranarrow50
 cart_name: "BlueSCSI Ultra - Narrow 50 pin"
 cart_description: "BlueSCSI Ultra - Narrow 50 pin - Assembled"
 cart_itemid: ultranarrow50
+cart_uk_tracked: true
 cart_price: 55
 cart_price_uk: 55
 cart_price_us: 75

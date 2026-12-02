@@ -5,6 +5,7 @@ permalink: /juicest
 cart_name: "JuiceST kit"
 cart_description: "Atari ST USB-C power - JuiceST"
 cart_itemid: juicest
+cart_uk_tracked: true
 cart_price: 43.50
 cart_price_uk: 43.50
 cart_price_us: 54.50

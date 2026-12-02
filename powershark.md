@@ -3,14 +3,18 @@ layout: page
 title: Amiga PowerShark 
 permalink: /powershark
 cart_name: "PowerShark"
-cart_description: "PowerShark - For all buyers"
+cart_description: "PowerShark - USB-C power for your Amiga"
 cart_itemid: powershark
+cart_uk_tracked: true
+cart_colour: "BEIGE"
+cart_stock: powershark
+cart_stock_black: powersharkbk
 cart_price: 88
 cart_price_uk: 88
-cart_price_uk_black: 88
 cart_price_us: 114
-cart_price_us_black: 114
 cart_price_row: 102
+cart_price_uk_black: 88
+cart_price_us_black: 114
 cart_price_row_black: 102
 cart_image: "assets/img/powershark2.webp"
 cart_image1: "assets/img/powershark3.webp"
@@ -24,7 +28,7 @@ tags:
 
 {% include carousel4.html %}
 
-{% if site.powersharkbk > 0 %}
+{% if site.powershark > 0 or site.powersharkbk > 0 %}
 {% else %}
 ##### Sorry, sold out, Next batch has been delayed, but should be arriving around early January 2027
 {% endif %}
@@ -46,7 +50,7 @@ Price includes shipping costs. Please choose your delivery region below. An alte
 
 &#128221; STOCK COUNT : Beige - {{site.powershark}} Black - {{site.powersharkbk}}
 
-{% if site.powersharkbk > 0 %}
+{% if site.powershark > 0 or site.powersharkbk > 0 %}
 {% include price.md %}
 {% else %}
 {% include outofstock.md %}

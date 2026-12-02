@@ -3,6 +3,7 @@ layout: page
 permalink: /potatofi
 title: 3D Desktop Mount V2 (PotatoFi)
 cart_itemid: v23dprintdesktoppotatofi
+cart_with_label: "BlueSCSI"
 cart_name: "Desktop Mount V2 (PotatoFi)"
 cart_description: "BlueSCSI Desktop Mount 3D Print V2 (PotatoFi)"
 cart_price: 12

@@ -2,6 +2,7 @@
 layout: page
 title: 3D Desktop Mount V2
 cart_itemid: v23dprintdesktop
+cart_with_label: "BlueSCSI"
 cart_name: "Desktop Mount V2"
 cart_description: "BlueSCSI Desktop Mount solid 3D Print V2"
 cart_price: 5

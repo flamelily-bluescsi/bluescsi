@@ -5,6 +5,7 @@ permalink: /rtc
 cart_name: "Epson Real Time Clock IC - RTC"
 cart_description: "Epson RTC IC for Denise or Alicia"
 cart_itemid: rtc
+cart_uk_tracked: false
 cart_price: 6
 cart_price_uk: 6
 cart_price_us: 15

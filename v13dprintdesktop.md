@@ -2,6 +2,7 @@
 layout: page
 title: 3D Desktop Mount V1
 cart_itemid: v13dprintdesktop
+cart_with_label: "BlueSCSI"
 cart_name: "Desktop Mount V1"
 cart_description: "BlueSCSI Desktop Mount 3D Print old V1"
 cart_price: 5

@@ -5,6 +5,7 @@ permalink: /db25kit
 cart_name: "V2 BlueSCSI DB25 Mini Kit"
 cart_description: "V2 BlueSCSI DB25 Mini Solder Kit"
 cart_itemid: db25kit
+cart_uk_tracked: true
 cart_price: 38
 cart_price_uk: 38
 cart_price_us: 58

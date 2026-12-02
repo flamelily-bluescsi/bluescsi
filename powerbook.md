@@ -5,6 +5,7 @@ permalink: /powerbook
 cart_name: "V2 BlueSCSI Powerbook"
 cart_description: "V2 BlueSCSI Powerbook - Full Tested Version"
 cart_itemid: powerbook
+cart_uk_tracked: true
 cart_price: 50
 cart_price_uk: 50
 cart_price_us: 65

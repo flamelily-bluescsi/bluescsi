@@ -5,6 +5,7 @@ title: I2S / AdLib Module for the PicoMEM ISA Expansion Card
 cart_name: "AdLib Module for the PicoMEM"
 cart_description: "AdLib Module for the PicoMEM ISA Expansion Card"
 cart_itemid: adlibpicomem
+cart_with_label: "PicoMEM"
 cart_price: 7
 cart_price_with: 7
 cart_price_without: 11

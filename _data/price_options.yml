@@ -1,0 +1,81 @@
+# Every price variant a product can have, in the order they appear in the
+# delivery dropdown. Used by _includes/price.md and catalog.txt.
+#
+# A product page gets an option only if it sets the matching front-matter
+# field: cart_price_<key> (e.g. cart_price_uk_kit). The cart SKU is the page's
+# cart_itemid followed by the key with underscores removed (e.g. db25ukkit).
+#
+#   flag          emoji shown at the start of the option
+#   text          option text; {with} is replaced by the page's cart_with_label
+#   note          text shown in brackets after the price
+#   tracked_note  show "(48hr tracked)" only if the page sets cart_uk_tracked: true
+#   colour        colour variant; the option is hidden when the stock count
+#                 named by the page's cart_stock_<colour> is 0
+#   catalog       suffix added to cart_name in the cart and in PayPal
+
+- key: with
+  flag: "🇬🇧🌍"
+  text: "Only with {with}"
+  catalog: "WITH"
+
+- key: without
+  flag: "🇬🇧🌍"
+  text: "Separate Purchase (without {with})"
+  note: "standard delivery"
+  catalog: "WITHOUT"
+
+- key: uk
+  flag: "🇬🇧"
+  text: "UK Delivery"
+  tracked_note: true
+  catalog: "UK"
+
+- key: uk_kit
+  flag: "🇬🇧"
+  text: "KIT UK Delivery"
+  catalog: "UK - Kit"
+
+- key: us
+  flag: "🇺🇸"
+  text: "US Delivery"
+  note: "Tariffs/Duties Paid"
+  catalog: "US"
+
+- key: us_kit
+  flag: "🇺🇸"
+  text: "KIT US Delivery"
+  note: "Tariffs/Duties Paid"
+  catalog: "US - Kit"
+
+- key: row
+  flag: "🌍"
+  text: "Rest of World"
+  note: "International tracked"
+  catalog: "ROW"
+
+- key: row_kit
+  flag: "🌍"
+  text: "KIT Rest of World"
+  note: "Standard Delivery"
+  catalog: "ROW - Kit"
+
+- key: uk_black
+  flag: "🇬🇧"
+  text: "UK Delivery"
+  tracked_note: true
+  colour: black
+  catalog: "UK - Black"
+
+- key: us_black
+  flag: "🇺🇸"
+  text: "US Delivery"
+  note: "Tariffs/Duties Paid"
+  colour: black
+  catalog: "US - Black"
+
+- key: row_black
+  flag: "🌍"
+  text: "Rest of World"
+  note: "International tracked"
+  colour: black
+  catalog: "ROW - Black"

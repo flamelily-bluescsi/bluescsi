@@ -3,6 +3,7 @@ layout: page
 permalink: /3ddb25mini
 title: 3D DB25 Mini Case V2
 cart_itemid: v23dprintdb25mini
+cart_with_label: "BlueSCSI"
 cart_name: "DB25 Mini Case V2"
 cart_description: "BlueSCSI DB25 Mini slide Case 3D Print V2"
 cart_price: 5

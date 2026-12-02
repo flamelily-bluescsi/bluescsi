@@ -5,6 +5,7 @@ permalink: /denise
 cart_name: "Amiga Denise PCB Kit"
 cart_description: "Amiga Denise PCB Kit - Mini-ITX sized Amiga"
 cart_itemid: denise
+cart_uk_tracked: true
 cart_price: 135
 cart_price_uk: 135
 cart_price_us: 155

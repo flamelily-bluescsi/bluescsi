@@ -5,6 +5,7 @@ permalink: /powerbookkit
 cart_name: "V2 BlueSCSI Powerbook Kit"
 cart_description: "V2 BlueSCSI Powerbook Solder Kit"
 cart_itemid: powerbookkit
+cart_uk_tracked: true
 cart_price: 38
 cart_price_uk: 38
 cart_price_us: 54

@@ -3,6 +3,7 @@ layout: page
 permalink: /3dfloppy
 title: 3D Desktop Mount V2 (Floppy)
 cart_itemid: v23dprintdesktopfloppy
+cart_with_label: "BlueSCSI"
 cart_name: "Desktop Mount V2 (Floppy)"
 cart_description: "BlueSCSI Desktop Mount 3D Print V2 (Floppy)"
 cart_price: 12

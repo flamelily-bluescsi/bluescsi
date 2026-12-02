@@ -5,6 +5,7 @@ permalink: /alicia1200
 cart_name: "Amiga Alicia 1200 PCB Kit"
 cart_description: "Amiga Alicia 1200 PCB Kit - Mini-ITX sized Amiga"
 cart_itemid: alicia1200
+cart_uk_tracked: true
 cart_price: 240
 cart_price_uk: 240
 cart_price_us: 270

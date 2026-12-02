@@ -5,6 +5,7 @@ permalink: /desktop
 cart_name: "V2 BlueSCSI Desktop"
 cart_description: "V2 BlueSCSI Desktop 50pin Right Angle - Assembled"
 cart_itemid: desktop
+cart_uk_tracked: true
 cart_price: 50
 cart_price_uk: 50
 cart_price_us: 64

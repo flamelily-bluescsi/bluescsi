@@ -5,6 +5,7 @@ permalink: /desktopkit
 cart_name: "V2 BlueSCSI Desktop Kit"
 cart_description: "V2 BlueSCSI Desktop 50pin Solder Kit"
 cart_itemid: desktopkit
+cart_uk_tracked: true
 cart_price: 38
 cart_price_uk: 38
 cart_price_us: 58

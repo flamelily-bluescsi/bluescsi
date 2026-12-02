@@ -5,6 +5,7 @@ permalink: /slimlinefloppy
 cart_name: "Slimline Laptop Floppy Drive"
 cart_description: "Slimline Drive for use with Mister or Greaseweazle"
 cart_itemid: slimlinefloppy
+cart_uk_tracked: true
 cart_price: 18
 cart_price_uk: 18
 cart_price_us: 30

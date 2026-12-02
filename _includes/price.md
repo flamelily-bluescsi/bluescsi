@@ -2,43 +2,45 @@
   <label for="deliveryOption" class="form-label" style="font-weight: 600; font-size: 1.1rem; margin-bottom: 0.5rem; display: block;">Select Delivery Region:</label>
   <select class="form-select" id="deliveryOption" onchange="updatePrice()" style="border: 2px solid #004e92; padding: 0.75rem; font-size: 1.1rem; margin-bottom: 1rem; width: 100%;">
     <option value="">-- Please select your region --</option>
-  {% if page.cart_name contains 'AdLib Module' %}
-    <option value="with" data-price="{{page.cart_price_with}}" data-sku="{{page.cart_itemid}}with">🇬🇧🌍 Only with PicoMEM - £{{page.cart_price_with}}</option>
-    <option value="without" data-price="{{page.cart_price_without}}" data-sku="{{page.cart_itemid}}without">🇬🇧🌍 Separate Adlib Purchase (without PicoMEM) - £{{page.cart_price_without}} (standard delivery)</option>
-  {% elsif page.cart_name contains 'PotatoFi' or page.cart_name contains 'DB25 Mini Case' or page.cart_name contains 'Desktop Mount' or page.cart_name contains 'Powerbook Mount' %}
-    <option value="with" data-price="{{page.cart_price_with}}" data-sku="{{page.cart_itemid}}with">🇬🇧🌍 Only with BlueSCSI - £{{page.cart_price_with}}</option>
-    <option value="without" data-price="{{page.cart_price_without}}" data-sku="{{page.cart_itemid}}without">🇬🇧🌍 Separate Purchase (without BlueSCSI) - £{{page.cart_price_without}} (standard delivery)</option>  
-  {% elsif page.cart_name contains 'PicoGUS' or page.cart_name contains 'PicoMEM' or page.cart_name contains 'PicoGX' or page.cart_name contains 'Midi' or page.cart_name contains 'CPU' or page.cart_name contains 'Expander' or page.cart_name contains 'VGA' or page.cart_name contains 'JuiceBox' or page.cart_name contains 'Front Panel' or page.cart_name contains 'Mister Floppy' or page.cart_name contains 'Slimline Floppy' or page.cart_name contains 'Audio for' or page.cart_name contains 'DAC' %}
-    <option value="uk" data-price="{{page.cart_price_uk}}" data-sku="{{page.cart_itemid}}uk">🇬🇧 UK Delivery - £{{page.cart_price_uk}}</option>
-    <option value="us" data-price="{{page.cart_price_us}}" data-sku="{{page.cart_itemid}}us">🇺🇸 US Delivery - £{{page.cart_price_us}} (Tariffs/Duties Paid)</option>
-    <option value="row" data-price="{{page.cart_price_row}}" data-sku="{{page.cart_itemid}}row">🌍 Rest of World - £{{page.cart_price_row}} (International tracked)</option>
-  {% elsif page.cart_name contains 'Alicia' %}
-    <option value="uk" data-price="{{page.cart_price_uk}}" data-sku="{{page.cart_itemid}}uk">🇬🇧 UK Delivery - £{{page.cart_price_uk}} (48hr tracked)</option>
-    <option value="us" data-price="{{page.cart_price_us}}" data-sku="{{page.cart_itemid}}us">🇺🇸 US Delivery - £{{page.cart_price_us}} (Tariffs/Duties Paid)</option>
-    <option value="row" data-price="{{page.cart_price_row}}" data-sku="{{page.cart_itemid}}row">🌍 Rest of World - £{{page.cart_price_row}} (International tracked)</option>
-  {% elsif page.cart_name contains 'PowerShark' %}
-   {% if site.powershark > 0 %}
-    <option value="uk" data-price="{{page.cart_price_uk}}" data-sku="{{page.cart_itemid}}uk">🇬🇧 BEIGE - UK Delivery - £{{page.cart_price_uk}} (48hr tracked)</option>
-    <option value="us" data-price="{{page.cart_price_us}}" data-sku="{{page.cart_itemid}}us">🇺🇸 BEIGE - US Delivery - £{{page.cart_price_us}} (Tariffs/Duties Paid)</option>
-    <option value="row" data-price="{{page.cart_price_row}}" data-sku="{{page.cart_itemid}}row">🌍 BEIGE - Rest of World - £{{page.cart_price_row}} (International tracked)</option>  
-    {% endif %}
-    {% if site.powersharkbk > 0 %}
-    <option value="uk" data-price="{{page.cart_price_uk_black}}" data-sku="{{page.cart_itemid}}ukblack">🇬🇧 BLACK - UK Delivery - £{{page.cart_price_uk_black}} (48hr tracked)</option>
-    <option value="us" data-price="{{page.cart_price_us_black}}" data-sku="{{page.cart_itemid}}usblack">🇺🇸 BLACK - US Delivery - £{{page.cart_price_us_black}} (Tariffs/Duties Paid)</option>
-    <option value="row" data-price="{{page.cart_price_row_black}}" data-sku="{{page.cart_itemid}}rowblack">🌍 BLACK - Rest of World - £{{page.cart_price_row_black}} (International tracked)</option>
-    {% endif %}
-  {% elsif page.cart_name contains 'T2' or page.cart_name contains 'HD68' or page.cart_name contains 'HD50' or page.cart_name contains 'Wide SCA' or page.cart_name contains 'CF Floppy' %}
-    <option value="uk" data-price="{{page.cart_price_uk}}" data-sku="{{page.cart_itemid}}uk">🇬🇧 UK Delivery - £{{page.cart_price_uk}}</option>
-    <option value="ukkit" data-price="{{page.cart_price_uk_kit}}" data-sku="{{page.cart_itemid}}ukkit">🇬🇧 KIT UK Delivery - £{{page.cart_price_uk_kit}}</option>
-    <option value="us" data-price="{{page.cart_price_us}}" data-sku="{{page.cart_itemid}}us">🇺🇸 US Delivery - £{{page.cart_price_us}} (Tariffs/Duties Paid)</option>
-    <option value="uskit" data-price="{{page.cart_price_us_kit}}" data-sku="{{page.cart_itemid}}uskit">🇺🇸 KIT US Delivery - £{{page.cart_price_us_kit}} (Tariffs/Duties Paid)</option>
-    <option value="row" data-price="{{page.cart_price_row}}" data-sku="{{page.cart_itemid}}row">🌍 Rest of World - £{{page.cart_price_row}} (International tracked)</option>  
-    <option value="rowkit" data-price="{{page.cart_price_row_kit}}" data-sku="{{page.cart_itemid}}rowkit">🌍 KIT Rest of World - £{{page.cart_price_row_kit}} (Standard Delivery)</option>  
-  {% else %}
-    <option value="uk" data-price="{{page.cart_price_uk}}" data-sku="{{page.cart_itemid}}uk">🇬🇧 UK Delivery - £{{page.cart_price_uk}} (48hr tracked)</option>
-    <option value="us" data-price="{{page.cart_price_us}}" data-sku="{{page.cart_itemid}}us">🇺🇸 US Delivery - £{{page.cart_price_us}} (Tariffs/Duties Paid)</option>
-    <option value="row" data-price="{{page.cart_price_row}}" data-sku="{{page.cart_itemid}}row">🌍 Rest of World - £{{page.cart_price_row}} (International tracked)</option>
-  {% endif %}
+  {%- comment -%}
+    One option per variant in _data/price_options.yml that this page has a
+    cart_price_<key> for. Optional page fields:
+      cart_with_label   name used in the "with"/"without" options (e.g. BlueSCSI)
+      cart_uk_tracked   true to show "(48hr tracked)" on UK delivery
+      cart_colour       colour name for the standard options (e.g. BEIGE)
+      cart_stock        stock key in _config.yml for the standard colour
+      cart_stock_black  stock key in _config.yml for the black colour
+  {%- endcomment -%}
+  {%- for opt in site.data.price_options -%}
+    {%- assign field = "cart_price_" | append: opt.key -%}
+    {%- assign price = page[field] -%}
+    {%- unless price -%}{%- continue -%}{%- endunless -%}
+
+    {%- if opt.colour -%}
+      {%- assign stock_field = "cart_stock_" | append: opt.colour -%}
+      {%- assign colour = opt.colour | upcase -%}
+    {%- else -%}
+      {%- assign stock_field = "cart_stock" -%}
+      {%- assign colour = page.cart_colour -%}
+    {%- endif -%}
+    {%- assign stock_key = page[stock_field] -%}
+    {%- if stock_key -%}
+      {%- unless site[stock_key] > 0 -%}{%- continue -%}{%- endunless -%}
+    {%- endif -%}
+
+    {%- assign label = opt.flag | append: " " -%}
+    {%- if colour -%}{%- assign label = label | append: colour | append: " - " -%}{%- endif -%}
+    {%- assign text = opt.text | replace: "{with}", page.cart_with_label -%}
+    {%- assign label = label | append: text | append: " - £" | append: price -%}
+    {%- if opt.note -%}
+      {%- assign label = label | append: " (" | append: opt.note | append: ")" -%}
+    {%- elsif opt.tracked_note and page.cart_uk_tracked -%}
+      {%- assign label = label | append: " (48hr tracked)" -%}
+    {%- endif -%}
+    {%- assign suffix = opt.key | remove: "_" -%}
+    {%- assign sku = page.cart_itemid | append: suffix %}
+    <option value="{{ suffix }}" data-price="{{ price }}" data-sku="{{ sku }}">{{ label }}</option>
+  {%- endfor %}
   </select>
   
   <div id="priceDisplay" style="display:none; font-size: 1.4rem; font-weight: 700; color: #004e92; margin: 1rem 0;">

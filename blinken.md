@@ -5,6 +5,7 @@ permalink: /blinken
 cart_name: "Blinkenlights SCSI Adapter kit"
 cart_description: "Blinkenlights SCSI Adapter kit"
 cart_itemid: blinkenlights
+cart_uk_tracked: false
 cart_price: 28
 cart_price_uk: 28
 cart_price_us: 43

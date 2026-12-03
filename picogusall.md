@@ -5,6 +5,7 @@ title: PicoGUS board assembled
 cart_name: "PicoGUS board"
 cart_description: "PicoGUS board - Fully Assembled"
 cart_itemid: picogusall
+cart_uk_tracked: true
 cart_price: 48
 cart_price_uk: 48
 cart_price_us: 64

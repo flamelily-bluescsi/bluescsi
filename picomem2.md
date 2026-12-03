@@ -5,6 +5,7 @@ title: PicoMEM 2 New all in One 8-Bit ISA Expansion Card
 cart_name: "PicoMEM 2 New 8-bit ISA"
 cart_description: "PicoMEM 2 New all in One 8-Bit ISA Expansion Card"
 cart_itemid: picomem2
+cart_uk_tracked: true
 cart_price: 74
 cart_price_uk: 74
 cart_price_us: 90

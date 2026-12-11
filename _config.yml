@@ -43,7 +43,7 @@ blinken: 7
 pico2w: 3
 picogus: 19
 picomem: 10
-picomem2: 39
+picomem2: 37
 adlib: 8
 denise: 9
 alicia: 6
@@ -68,7 +68,7 @@ aliciapanel: 0
 t2adapter: 17
 ultranarrow50: 17
 ultrawide68: 1
-ultrawide80: 24
+ultrawide80: 22
 narrowexpander: 16
 audionarrowwide: 18
 frontpanel: 28

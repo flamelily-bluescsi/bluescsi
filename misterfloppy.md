@@ -30,6 +30,7 @@ This is to purchase a Mister Floppy board to use a real floppy drive for your Am
 
 * Main SMD soldered PCB, with default jumpers set
 * Rev 1.65 PCB
+* You will need to source a USB A-A cable [https://link.amazon/B03O7WGRA](https://link.amazon/B03O7WGRA)
 * We sell slimline floppy drives [here](/slimlinefloppy) 
 
 Price includes shipping costs. Make sure you choose the correct delivery region from the dropdown.

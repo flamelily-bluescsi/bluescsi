@@ -27,11 +27,13 @@ catalog = {
 	},
 		{%- endif -%}
 	{%- endfor %}
+
+	{%- if page.cart_price %}
 	{{ page.cart_itemid }}: {
 		name: "{{ page.cart_name }}",
 		description: "{{ page.cart_description }}",
 		price: {{ page.cart_price }}
-	}
-	{%- unless forloop.last -%},{%- endunless -%}
+	},
+	{%- endif -%}
 {%- endfor %}
 }

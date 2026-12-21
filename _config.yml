@@ -66,7 +66,8 @@ hd50adapter: 5
 framethrower: 0
 ram: 0
 denisepanel: 5
-aliciapanel: 0
+aliciapanel: 10
+aliciapanelblack: 10
 t2adapter: 17
 ultranarrow50: 17
 ultrawide68: 1

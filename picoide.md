@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 note: true
 permalink: /picoide
 tags: 
@@ -7,24 +7,16 @@ tags:
 ---
 ######  PicoIDE Products -- COMING SOON
 
-  <p class="lead text-center">
-    <img src="/assets/img/picoide-power.webp" class="img-thumbnail" alt="PicoIDE power on">
-  </p>
+{% assign cat_items = site.pages |  where_exp:"page", "page.tags contains 'pide'" %}
 
-We will be the registered UK distributor for the [PicoIDE](https://picoide.com/){:target="_blank"}, and the project creator will get a share of every purchase.
+<div class="container">
 
-You can visit the PicoIDE documentation page here - [https://picoide.com/docs/](https://picoide.com/docs/){:target="_blank"} to learn about how it functions.
-
-Visit [https://picoide.com](https://picoide.com/){:target="_blank"} to learn more.
-
-<!-- form HTML -->
-<form action="https://formspree.io/f/mreajkpq"
-  method="POST">
-  <div class="mb-3">
-  	<p>If you would like to register your interest and get an email notification when the PicoIDE is available, then enter and submit your email address below. Please be aware this device is still in mass production so please be patient. We estimate around Jan/Feb 2027.</p>
-    <label for="email" class="form-label">Your Email:</label>
-    <input type="email" class="form-control" name="email" id="email" autocomplete="email" aria-describedby="emailHelp" required>
-    <div id="emailHelp" class="form-text">We'll never share your email.</div>
-  </div>
-  <button type="submit" class="btn btn-primary">Send</button>
-</form>
+<u>PicoIDE Products</u>
+<div class="row">
+  {% for page in cat_items %}
+<div class="col-md-4" markdown="1">
+{% include listnoprice.md %}
+</div>
+    {% endfor %}
+</div>
+</div>

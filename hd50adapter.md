@@ -16,8 +16,7 @@ cart_image: "assets/img/HD50-top.webp"
 cart_image1: "assets/img/HD50-bottom.webp"
 tags: 
   - scsi
-  - deskv2
-  - ultra
+  - bluescsiaccessory
 ---
 
 ##### HD50 SCSI Adapter Assembled and Kit version

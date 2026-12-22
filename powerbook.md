@@ -14,7 +14,7 @@ cart_image: "assets/img/v2powerbook.jpg"
 cart_image1: "assets/img/PowerBook_pcb.jpg"
 tags: 
   - scsi
-  - pbv2
+  - bluescsiv2
 ---
 
 ##### 🇬🇧🌍 BlueSCSI V2 Powerbook 🌍🇬🇧

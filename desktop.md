@@ -14,7 +14,7 @@ cart_image: "assets/img/desktop.webp"
 cart_image1: "assets/img/desktop1.webp"
 tags: 
   - scsi
-  - deskv2
+  - bluescsiv2
 ---
 
 ##### 🇬🇧🌍 BlueSCSI V2 Desktop 🌍🇬🇧

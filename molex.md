@@ -9,7 +9,7 @@ cart_price: 5
 cart_image: "assets/img/molex.webp"
 tags: 
   - scsi
-  - deskv2
+  - bluescsiaccessory
   - pide
 ---
 

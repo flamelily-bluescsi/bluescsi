@@ -13,7 +13,7 @@ cart_image: "assets/img/narrowexpander.webp"
 cart_image1: "assets/img/Ultra50_expander.webp"
 tags: 
   - scsi
-  - ultra
+  - bluescsiaccessory
 ---
 
 ##### 🇬🇧🌍 BlueSCSI Ultra - Narrow Expander Card 🌍🇬🇧

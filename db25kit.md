@@ -15,7 +15,7 @@ cart_image1: "assets/img/DB25_pcb.webp"
 cart_image2: "assets/img/DB25_pcb1.webp"
 tags: 
   - scsi
-  - db25v2
+  - bluescsiv2
 ---
 
 ##### 🇬🇧🌍 BlueSCSI V2 DB25 Mini Kit 🌍🇬🇧

@@ -13,7 +13,7 @@ cart_image: "assets/img/Front-bottom.webp"
 cart_image1: "assets/img/Front-top.webp"
 tags: 
   - scsi
-  - ultra
+  - bluescsiaccessory
 ---
 
 ##### 🇬🇧🌍 BlueSCSI Ultra and V2 - Front Panel 🌍🇬🇧

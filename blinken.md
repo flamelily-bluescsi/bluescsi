@@ -16,8 +16,7 @@ cart_image1: "assets/img/blinken1.webp"
 cart_image2: "assets/img/blinken2.webp"
 tags: 
   - scsi
-  - deskv2
-  - ultra
+  - bluescsiaccessory
 ---
 
 ##### Blinkenlights SCSI Adapter Kit

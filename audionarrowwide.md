@@ -13,7 +13,7 @@ cart_image: "assets/img/audioheader.webp"
 cart_image1: "assets/img/Ultra50_audio.webp"
 tags: 
   - scsi
-  - ultra
+  - bluescsiaccessory
 ---
 
 ##### 🇬🇧🌍 BlueSCSI Ultra - Audio for Narrow/Wide 🌍🇬🇧

@@ -10,6 +10,7 @@ cart_image: "assets/img/pico2w.webp"
 cart_image1: "assets/img/BSV2-pico2w.webp"
 tags: 
   - scsi
+  - bluescsiaccessory
   - v2
 ---
 

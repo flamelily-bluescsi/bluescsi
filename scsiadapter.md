@@ -10,8 +10,7 @@ cart_image: "assets/img/scsiadapter.webp"
 cart_image1: "assets/img/scsiadapter1.webp"
 tags: 
   - scsi
-  - db25v2
-  - deskv2
+  - bluescsiaccessory
 ---
 
 ##### SCSI Adapter Assembled

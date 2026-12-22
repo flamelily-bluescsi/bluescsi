@@ -16,8 +16,7 @@ cart_image: "assets/img/hd68-adapter.webp"
 cart_image1: "assets/img/hd68-adapter1.webp"
 tags: 
   - scsi
-  - deskv2
-  - ultra
+  - bluescsiaccessory
 ---
 
 ##### HD68 SCSI Adapter Assembled and kit version

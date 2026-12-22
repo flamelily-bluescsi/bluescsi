@@ -33,7 +33,6 @@ This is to purchase a Mister Floppy board to use a real floppy drive for your Am
 * You will need to source a USB A-A cable [https://link.amazon/B03O7WGRA](https://link.amazon/B03O7WGRA)
 * You will need to source a floppy cable [https://link.amazon/B0eTeSzbu](https://link.amazon/B0eTeSzbu)
 * (Optional) power cable for the MisterFloppy [https://link.amazon/B0fM6xKWE](https://link.amazon/B0fM6xKWE)
-* We sell slimline floppy drives [here](/slimlinefloppy)
 
 Price includes shipping costs. Make sure you choose the correct delivery region from the dropdown.
 

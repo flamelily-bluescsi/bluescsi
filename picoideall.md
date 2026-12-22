@@ -9,6 +9,7 @@ cart_uk_tracked: true
 cart_colour: BEIGE
 cart_stock: picoidebeige
 cart_stock_black: picoideblack
+cart_soldout_label: "Coming soon"
 cart_price: 106
 cart_price_uk: 106
 cart_price_us: 128

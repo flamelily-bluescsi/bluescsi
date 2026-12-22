@@ -7,16 +7,6 @@ tags:
 ---
 ######  PicoIDE Products -- COMING SOON
 
-{% assign cat_items = site.pages |  where_exp:"page", "page.tags contains 'pide'" %}
+##### PicoIDE Products
 
-<div class="container">
-
-<u>PicoIDE Products</u>
-<div class="row">
-  {% for page in cat_items %}
-<div class="col-md-4" markdown="1">
-{% include listnoprice.md %}
-</div>
-    {% endfor %}
-</div>
-</div>
+{% include productgrid.html tag="pide" %}

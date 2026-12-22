@@ -3,6 +3,7 @@ layout: page
 title: Black NIC PCB
 permalink: /nic
 cart_itemid: nicpcb
+cart_stock: nic
 cart_name: "Black NIC PCB for Denise"
 cart_description: "Black Network card PCB for Denise"
 cart_price: 30

@@ -5,6 +5,7 @@ permalink: /vga
 cart_name: "VGA Adapter PCB"
 cart_description: "Denise RGB out to a VGA socket for 15Khz monitors"
 cart_itemid: vga
+cart_stock: vgaadapter
 cart_price: 15
 cart_price_uk: 15
 cart_price_us: 25

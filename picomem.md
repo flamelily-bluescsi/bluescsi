@@ -20,15 +20,6 @@ While the PicoMEM (and PicoMEM 2) is in an advanced and functioning state, pleas
 </p>
 <hr>
 
-{% assign cat_items = site.pages |  where_exp:"page", "page.tags contains 'pm'" %}
-<u>🌍🇬🇧 PicoMEM Products 🇬🇧🌍</u>
+##### 🌍🇬🇧 PicoMEM Products 🇬🇧🌍
 
-<div class="container">
-<div class="row">
-	{% for page in cat_items %}
-<div class="col-md-4" markdown="1">
-{% include listnoprice.md %}
-</div>
-	  {% endfor %}
-</div>
-</div>
+{% include productgrid.html tag="pm" %}

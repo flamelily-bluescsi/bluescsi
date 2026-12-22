@@ -3,6 +3,7 @@ layout: page
 title: 4 RAM modules for Alicia 1200
 permalink: /aliciaram
 cart_itemid: aliciaram
+cart_stock: ram
 cart_name: "RAM modules for Alicia 1200"
 cart_description: "Amiga RAM modules for Alicia 1200 (4)"
 cart_price: 22

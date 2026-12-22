@@ -3,6 +3,7 @@ layout: page
 title: Amiga Video DAC
 permalink: /dac
 cart_itemid: videodac
+cart_stock: dac
 cart_name: "Amiga Video DAC"
 cart_description: "Amiga Video Digital to Analog Converter (DAC)"
 cart_price: 18

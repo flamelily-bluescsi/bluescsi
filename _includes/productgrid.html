@@ -2,33 +2,55 @@
   Responsive grid of product cards for every page with a given tag.
   Usage: {% raw %}{% include productgrid.html tag="ultra" %}{% endraw %}
   Stock comes from _config.yml, using the page's cart_stock key if it has one,
-  otherwise its cart_itemid without "kit". The "From" price is the lowest of
-  cart_price and every cart_price_<key> the page sets (_data/price_options.yml). Styles are in assets/css/style.scss.
+  otherwise its cart_itemid without "kit", plus cart_stock_black if set. The "From" price is the lowest of
+  cart_price and every cart_price_<key> the page sets (_data/price_options.yml).
+  Products with no stock entry in _config.yml show no stock level. If the lowest
+  price is cart_price_with, the card says what it must be bought with.
+  cart_soldout_label replaces "Out of stock" (e.g. "Coming soon").
+  cart_blurb replaces the text under the name, which is normally
+  cart_description without the repeated product name.
+  Styles are in assets/css/style.scss.
 {%- endcomment -%}
 {%- assign grid_items = site.pages | where_exp: "item", "item.tags contains include.tag" -%}
 <div class="product-grid">
 {%- for item in grid_items -%}
 {%- assign base_item = item.cart_itemid | split: "kit" | first -%}
 {%- assign stock_key = item.cart_stock | default: base_item -%}
-{%- assign stock = site[stock_key] | default: 0 -%}
+{%- assign stock = site[stock_key] -%}
+{%- if item.cart_stock_black -%}
+{%- assign stock = stock | plus: site[item.cart_stock_black] -%}
+{%- endif -%}
+{%- assign sold_out = false -%}
+{%- if stock and stock < 1 -%}{%- assign sold_out = true -%}{%- endif -%}
 {%- assign from_price = item.cart_price -%}
 {%- for opt in site.data.price_options -%}
 {%- assign field = "cart_price_" | append: opt.key -%}
 {%- assign price = item[field] -%}
 {%- if price and price < from_price -%}{%- assign from_price = price -%}{%- endif -%}
 {%- endfor -%}
+{%- assign shown_price = from_price -%}
+{%- assign price_parts = from_price | append: "" | split: "." -%}
+{%- if price_parts[1].size == 1 -%}{%- assign shown_price = from_price | append: "0" -%}{%- endif -%}
 {%- assign name_prefix = item.cart_name | append: " - " -%}
-{%- assign blurb = item.cart_description | remove_first: name_prefix | remove_first: item.cart_name | strip %}
-<div class="product-card{% if stock < 1 %} product-card-soldout{% endif %}">
+{%- assign blurb = item.cart_description -%}
+{%- assign name_length = item.cart_name | size -%}
+{%- assign blurb_start = blurb | slice: 0, name_length -%}
+{%- if blurb_start == item.cart_name -%}
+{%- assign blurb = blurb | remove_first: name_prefix | remove_first: item.cart_name | strip -%}
+{%- endif -%}
+{%- assign blurb = item.cart_blurb | default: blurb %}
+<div class="product-card{% if sold_out and item.cart_soldout_label == nil %} product-card-soldout{% endif %}">
 <img class="product-card-img" src="{{ item.cart_image | prepend: '/' | relative_url }}" alt="" width="1000" height="750" loading="lazy">
 <div class="product-card-body">
 <a class="product-card-title stretched-link" href="{{ item.url | relative_url }}">{{ item.cart_name }}</a>
 {% if blurb != "" %}<div class="product-card-blurb">{{ blurb }}</div>{% endif %}
 <div class="product-card-meta">
-<span class="product-card-price">From £{{ from_price }}</span>
-{% if stock < 1 %}<span class="product-card-stock stock-out">Out of stock</span>
-{% elsif stock <= 5 %}<span class="product-card-stock stock-low">Only {{ stock }} left</span>
-{% else %}<span class="product-card-stock stock-ok">{{ stock }} in stock</span>{% endif %}
+<span class="product-card-price">From £{{ shown_price }}</span>
+{% if sold_out and item.cart_soldout_label %}<span class="product-card-stock stock-low">{{ item.cart_soldout_label }}</span>
+{% elsif sold_out %}<span class="product-card-stock stock-out">Out of stock</span>
+{% elsif stock and stock <= 5 %}<span class="product-card-stock stock-low">Only {{ stock }} left</span>
+{% elsif stock %}<span class="product-card-stock stock-ok">{{ stock }} in stock</span>{% endif %}
+{% if item.cart_with_label and item.cart_price_with == from_price %}<span class="product-card-stock stock-note">with a {{ item.cart_with_label }}</span>{% endif %}
 </div>
 </div>
 </div>

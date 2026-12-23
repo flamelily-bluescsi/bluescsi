@@ -3,6 +3,7 @@ layout: page
 title: CF Floppy IO
 permalink: /cffloppy
 cart_itemid: cffloppy
+cart_blurb: "PCB only or Kit"
 cart_name: "CF Floppy IO PCB for Denise"
 cart_description: "CF Floppy IO PCB for Denise"
 cart_price: 10

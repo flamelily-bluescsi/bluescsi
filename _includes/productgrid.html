@@ -9,6 +9,8 @@
   cart_soldout_label replaces "Out of stock" (e.g. "Coming soon").
   cart_blurb replaces the text under the name, which is normally
   cart_description without the repeated product name.
+  Products with a kit price (cart_price_uk_kit) get "Assembled or Kit" added to
+  that text, unless cart_blurb is set.
   Styles are in assets/css/style.scss.
 {%- endcomment -%}
 {%- assign grid_items = site.pages | where_exp: "item", "item.tags contains include.tag" -%}
@@ -37,6 +39,10 @@
 {%- assign blurb_start = blurb | slice: 0, name_length -%}
 {%- if blurb_start == item.cart_name -%}
 {%- assign blurb = blurb | remove_first: name_prefix | remove_first: item.cart_name | strip -%}
+{%- endif -%}
+{%- if item.cart_price_uk_kit -%}
+{%- if blurb == "" -%}{%- assign blurb = "Assembled or Kit" -%}
+{%- else -%}{%- assign blurb = blurb | append: " - Assembled or Kit" -%}{%- endif -%}
 {%- endif -%}
 {%- assign blurb = item.cart_blurb | default: blurb %}
 <div class="product-card{% if sold_out and item.cart_soldout_label == nil %} product-card-soldout{% endif %}">

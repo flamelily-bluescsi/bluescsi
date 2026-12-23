@@ -33,6 +33,7 @@ remote_theme: pages-themes/tactile
 plugins:
   - jekyll-feed
   - jekyll-remote-theme
+  - jekyll-redirect-from
 
 icon: "&#128722;"
 # Stock

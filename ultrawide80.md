@@ -5,6 +5,7 @@ permalink: /ultrawide80
 cart_name: "BlueSCSI Ultra - Wide SCA (80 pin)"
 cart_description: "BlueSCSI Ultra - Wide SCA (80 pin)"
 cart_itemid: ultrawide80
+cart_kit_tracked: true
 cart_price: 80
 cart_price_uk: 80
 cart_price_us: 98

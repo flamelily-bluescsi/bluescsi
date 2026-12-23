@@ -7,6 +7,7 @@
     cart_price_<key> for. Optional page fields:
       cart_with_label   name used in the "with"/"without" options (e.g. BlueSCSI)
       cart_uk_tracked   true to show "(48hr tracked)" on UK delivery
+      cart_kit_tracked  true if kits are sent tracked, like the assembled version
       cart_colour       colour name for the standard options (e.g. BEIGE)
       cart_stock        stock key in _config.yml for the standard colour
       cart_stock_black  stock key in _config.yml for the black colour
@@ -32,7 +33,9 @@
     {%- if colour -%}{%- assign label = label | append: colour | append: " - " -%}{%- endif -%}
     {%- assign text = opt.text | replace: "{with}", page.cart_with_label -%}
     {%- assign label = label | append: text | append: " - £" | append: price -%}
-    {%- if opt.note -%}
+    {%- if opt.tracked_kit_note and page.cart_kit_tracked -%}
+      {%- assign label = label | append: " (" | append: opt.tracked_kit_note | append: ")" -%}
+    {%- elsif opt.note -%}
       {%- assign label = label | append: " (" | append: opt.note | append: ")" -%}
     {%- elsif opt.tracked_note and page.cart_uk_tracked -%}
       {%- assign label = label | append: " (48hr tracked)" -%}

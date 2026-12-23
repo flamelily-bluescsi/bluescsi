@@ -17,7 +17,14 @@ if( Object.keys( cart ).length != 0 ) {
 
   for( const item in cart ) {
     const name = catalog[item].name;
-    const nameParts = name.split( ' ' );
+    // The region is normally the last word of the name. V2 BlueSCSI and Ultra Wide
+    // kits, and both colours of PowerShark and PicoIDE, have "- Kit" or a colour
+    // after it, which is removed here so they count towards the discount. Other
+    // kits and colours are low value, so they are left alone and do not count.
+    const nameParts = name
+      .replace( /^((?:V2 BlueSCSI|BlueSCSI Ultra - Wide) .*) - Kit$/, '$1' )
+      .replace( /^((?:PowerShark|PicoIDE) .*) - (?:Beige|Black)$/, '$1' )
+      .split( ' ' );
     const lastWord = nameParts[ nameParts.length - 1 ].toUpperCase();
     
     total += catalog[item].price * cart[item];

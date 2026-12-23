@@ -37,3 +37,18 @@ catalog = {
 	{%- endif -%}
 {%- endfor %}
 }
+
+// The V2 kits used to be separate products (e.g. db25kituk). Rename any still
+// saved in a visitor's cart to the current SKU.
+function currentSku(sku) {
+	const old = sku.match(/^(db25|desktop|powerbook)kit(uk|us|row)?$/);
+	return old ? old[1] + (old[2] || "uk") + "kit" : sku;
+}
+if (typeof(Storage) !== "undefined" && localStorage.cart) {
+	const saved = JSON.parse(localStorage.cart);
+	const updated = {};
+	for (const sku in saved) {
+		updated[currentSku(sku)] = (updated[currentSku(sku)] || 0) + saved[sku];
+	}
+	localStorage.cart = JSON.stringify(updated);
+}

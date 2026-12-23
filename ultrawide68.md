@@ -6,6 +6,7 @@ cart_name: "BlueSCSI Ultra - Wide 68 pin"
 cart_description: "BlueSCSI Ultra - Wide 68 pin"
 cart_itemid: ultrawide68
 cart_uk_tracked: true
+cart_kit_tracked: true
 cart_price: 70
 cart_price_uk: 70
 cart_price_us: 87

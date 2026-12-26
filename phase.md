@@ -18,7 +18,7 @@ tags:
 
 {% include carousel1.html %}
 
-This is to purchase a Phillips / Signetics NE564N phase-locked loop chip for [Alicia 1200](/alicia1200). This is for U7 on Alicia. You can find the BOM and build instructions [here.](https://nextcloud.syntaxsociety.se/index.php/s/R3twMwanY6oLrHd?dir=/Scandoubler-VP2&editing=false&openfile=true){:target="_blank"}
+This is to purchase a Phillips / Signetics NE564N phase-locked loop chip for the scandoubler for [Alicia 1200](/alicia1200). This is for U7 on an Alicia scandoubler. You can find the BOM and build instructions for the scandoubler [here.](https://nextcloud.syntaxsociety.se/index.php/s/R3twMwanY6oLrHd?dir=/Scandoubler-VP2&editing=false&openfile=true){:target="_blank"}
 
 * This is for use in an [Alica 1200](/alicia1200)
 * Phillips / Signetics NE564N

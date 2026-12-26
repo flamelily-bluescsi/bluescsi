@@ -119,3 +119,68 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+/* Pre-order pages (_layouts/preorder.html). Only the frame around PayPal's
+   product block is styled here; PayPal styles the inside of it. */
+.preorder {
+  max-width: 1000px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.4;
+  text-shadow: none;
+}
+
+.preorder-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.preorder-badge {
+  padding: 0.25rem 0.75rem;
+  background: #004e92;
+  border-radius: 1rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.preorder-region {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.preorder .preorder-steps {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+  list-style: decimal;
+}
+
+.preorder-card {
+  padding: 0.5rem 1.5rem 0;
+  background: #fff;
+  border: 1px solid #d5d5d5;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Stays in view at the bottom of the screen so the cart is easy to find */
+.preorder-checkout {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #f8f9fa;
+  border: 1px solid #d5d5d5;
+  border-top: 2px solid #004e92;
+  border-radius: 0 0 8px 8px;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .preorder-card { padding: 0 1rem; }
+  .preorder-checkout { padding: 0.75rem 1rem; }
+}

@@ -8,6 +8,8 @@
     <link rel="stylesheet" type="text/css" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
 
 {% seo %}
+    <!-- Pre-order pages are only for people given the link, so keep them out of search engines -->
+    <meta name="robots" content="noindex">
     {% include head-custom.html %}
     {% include header.html %}
     <script src="https://www.paypalobjects.com/ncp/cart/cart.js" data-merchant-id="93FFVJB8TX9CY"></script>
@@ -32,7 +34,33 @@
         </header>
         <section id="main_content">
         <main class="container mt-4">
-          {{ content }}
+          <!-- Each page sets preorder_region and paypal_button_id. The product name,
+               photos, price, description and options are all edited in PayPal. -->
+          <div class="preorder">
+            <div class="preorder-heading">
+              <span class="preorder-badge">Pre-order</span>
+              <span class="preorder-region">{{ page.preorder_region }}</span>
+            </div>
+            <ol class="preorder-steps">
+              <li>Choose your colour and quantity</li>
+              <li>Click <b>Add to Cart</b></li>
+              <li>Click the cart button to check out with PayPal</li>
+            </ol>
+            <div class="preorder-card">
+              <paypal-add-to-cart-button data-id="{{ page.paypal_button_id }}"></paypal-add-to-cart-button>
+              <script>
+                cartPaypal.AddToCart({ id: "{{ page.paypal_button_id }}" })
+              </script>
+            </div>
+            <div class="preorder-checkout">
+              <span>Added to your cart? Check out here</span>
+              <paypal-cart-button data-id="pp-view-cart"></paypal-cart-button>
+              <script>
+                cartPaypal.Cart({ id: "pp-view-cart" })
+              </script>
+            </div>
+            {{ content }}
+          </div>
         </main>
         </section>
       {% include footer.html %}

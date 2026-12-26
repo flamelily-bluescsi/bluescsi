@@ -13,10 +13,10 @@ cart_soldout_label: "Coming soon"
 cart_price: 110
 cart_price_uk: 110
 cart_price_us: 135
-cart_price_row: 125
+cart_price_row: 128
 cart_price_uk_black: 110
 cart_price_us_black: 135
-cart_price_row_black: 125
+cart_price_row_black: 128
 cart_image: "assets/img/picoide-front.webp"
 cart_image1: "assets/img/picoide-black.webp"
 tags: 

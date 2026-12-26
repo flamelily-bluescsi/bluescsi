@@ -10,13 +10,13 @@ cart_colour: BEIGE
 cart_stock: picoidebeige
 cart_stock_black: picoideblack
 cart_soldout_label: "Coming soon"
-cart_price: 106
-cart_price_uk: 106
-cart_price_us: 128
-cart_price_row: 122
-cart_price_uk_black: 106
-cart_price_us_black: 128
-cart_price_row_black: 122
+cart_price: 110
+cart_price_uk: 110
+cart_price_us: 135
+cart_price_row: 125
+cart_price_uk_black: 110
+cart_price_us_black: 135
+cart_price_row_black: 125
 cart_image: "assets/img/picoide-front.webp"
 cart_image1: "assets/img/picoide-black.webp"
 tags: 

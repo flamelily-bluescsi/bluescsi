@@ -5,10 +5,10 @@ permalink: /scandoubler
 cart_name: "Alicia 1200 VideoPort 2 Scandoubler kit"
 cart_description: "Alicia 1200 VideoPort 2 Scandoubler kit"
 cart_itemid: scandoubler
-cart_price: 108
-cart_price_uk: 108
-cart_price_us: 128
-cart_price_row: 118
+cart_price: 109
+cart_price_uk: 109
+cart_price_us: 135
+cart_price_row: 125
 cart_image: "assets/img/scandoubler1.webp"
 cart_image1: "assets/img/scandoubler2.webp"
 cart_image2: "assets/img/scandoubler3.webp"

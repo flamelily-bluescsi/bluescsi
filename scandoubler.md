@@ -32,14 +32,16 @@ We supply:
 * VP2 Connector (CN1)
 
 The buyer needs to acquire and assemble:
-* Video DAC (ADV101) [HERE](/dac)
-* U7 NE564 [HERE](/phase)
+* Video DAC (ADV101) [Buy HERE](/dac)
+* U7 NE564 [Buy HERE](/phase)
 * 1k Ohms 0.5W, 1/2W Trimmer
 * CAP ALUM 1000UF 20% 6.3V T/H
 * 2x Connector Header Through Hole 3 position 0.100″ (2.54mm)
 * 9x Jumpers (2.54mm)
 * Internal RGB input header (optional for future internal graphics expansion)
 * DIP-24 sockets for U9 & U22 (optional)
+
+Here is a Digikey basket link for the 3 important components needed above [https://digikey.co.uk/short/d795thtf](https://digikey.co.uk/short/d795thtf){:target="_blank"}
 
 &#128221; STOCK COUNT: {{site.scandoubler}}
 

@@ -1,22 +1,24 @@
 ---
 layout: null
 ---
+{%- assign desktop = site.desktop | default: 0 -%}
+{%- assign db25 = site.db25 | default: 0 -%}
+{%- assign powerbook = site.powerbook | default: 0 -%}
+{%- assign c50 = 0 -%}
+{%- assign ultra = site.ultranarrow50 | default: 0 -%}
+{%- assign wide = site.ultrawide68 | default: 0 -%}
+{%- assign sca = site.ultrawide80 | default: 0 -%}
 {
-    "stock_quantity": {{ site.desktop | plus: site.db25 }},
-    "product": {
-        "variants": {
-            "desktop": {
-                "assembled": {{site.desktop}},
-                "kit": {{site.desktop}}
-            },
-            "powerbook": {
-                "assembled": {{site.powerbook}},
-                "kit": {{site.powerbook}}
-            },
-            "db25": {
-                "assembled": {{site.db25}},
-                "kit": {{site.db25}}
-            }
-        }
+  "stock_quantity": {{ desktop | plus: db25 | plus: powerbook | plus: c50 | plus: ultra | plus: wide | plus: sca }},
+  "product": {
+    "variants": {
+      "desktop":   { "assembled": {{ desktop }}, "kit": {{ desktop }} },
+      "db25":      { "assembled": {{ db25 }}, "kit": {{ db25 }} },
+      "powerbook": { "assembled": {{ powerbook }}, "kit": {{ powerbook }} },
+      "c50":       { "assembled": {{ c50 }}, "kit": {{ c50 }} },
+      "ultra":     { "assembled": {{ ultra }}, "kit": {{ ultra }} },
+      "wide":      { "assembled": {{ wide }}, "kit": {{ wide }} },
+      "sca":       { "assembled": {{ sca }}, "kit": {{ sca }} }
     }
+  }
 }

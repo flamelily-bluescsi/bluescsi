@@ -37,8 +37,8 @@ plugins:
 
 icon: "&#128722;"
 # Stock
-db25: 22
-desktop: 17
+db25: 19
+desktop: 16
 powerbook: 12
 blinken: 7
 pico2w: 3
@@ -46,7 +46,7 @@ picogus: 11
 picoidebeige: 0
 picoideblack: 0
 picomem: 10
-picomem2: 21
+picomem2: 19
 adlib: 8
 denise: 9
 alicia: 6
@@ -70,9 +70,9 @@ denisepanel: 5
 aliciapanel: 10
 aliciapanelblack: 8
 t2adapter: 17
-scandoubler: 3
+scandoubler: 1
 phase: 3
-ultranarrow50: 17
+ultranarrow50: 16
 ultrawide68: 19
 ultrawide80: 22
 narrowexpander: 16

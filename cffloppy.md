@@ -10,9 +10,9 @@ cart_price: 10
 cart_price_uk: 10
 cart_price_us: 18
 cart_price_row: 15
-cart_price_uk_kit: 30
-cart_price_us_kit: 38
-cart_price_row_kit: 35
+cart_price_uk_kit: 20
+cart_price_us_kit: 35
+cart_price_row_kit: 32
 cart_image: "assets/img/CF-Floppy-IO.webp"
 cart_image1: "assets/img/cffloppytopkit.webp"
 cart_image2: "assets/img/cffloppybottomkit.webp"
